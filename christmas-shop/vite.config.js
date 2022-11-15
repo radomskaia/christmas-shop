@@ -8,8 +8,9 @@ import {defineConfig} from 'vite'
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-    base: 'radomskaia-JSFE2024Q4/christmas-shop',
+    base: '/radomskaia-JSFE2024Q4/christmas-shop',
     build: {
+        sourcemap: true,
         rollupOptions: {
             input: {
                 main: resolve(__dirname, 'index.html'),
